@@ -1,0 +1,6 @@
+REM Database settings
+@{
+    pool_size = 0x14;
+    keep_alive = ?[pool_size - 10];
+    cache = ?[0x64 mod 3];
+}

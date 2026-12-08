@@ -1,0 +1,7 @@
+REM Graphics settings
+@{
+    width = 0x780;
+    height = 0x438;
+    resolution = ?[width + height];
+    refresh_rate = ?[144 mod 60];
+}
