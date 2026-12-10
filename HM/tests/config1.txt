@@ -1,7 +1,0 @@
-REM Server configuration
-@{
-    port = 0x1F90;
-    timeout = ?[0x1F90 mod 10];
-    retries = ?[10 - 5];
-    max_connections = ?[port + 100];
-}
